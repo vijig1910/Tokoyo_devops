@@ -1,2 +1,1 @@
-
-i, where are you
+hii, how are you, now i ahve resolved git conflict by manually editing 
