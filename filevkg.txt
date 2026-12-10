@@ -1,2 +1,1 @@
-hii, how are you, now i ahve resolved git conflict by manually editing 
 i'm updating this file, for example to acknowledge of updates using POll SCM triggers
