@@ -1,1 +1,1 @@
-hi vijay welcome to Devops Class
+im welcome to CI integration and testing class
